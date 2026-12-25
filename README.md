@@ -10,6 +10,7 @@ Awesome tips to guide you in Toronto, Canada 🇨🇦
 - Uber is available
 - Lyft is available
 - [Metrolinx Go Train](http://www.metrolinx.com/en/) - Connects cities around Toronto
+- [Live traffic and transit map](https://canaone.ca/en/toronto/probki/) - Road closures, where your subway train or bus is now, GO/UP Express departures and airport security waits
 
 ## Parks
 - [High Park](http://www.highparktoronto.com/)
